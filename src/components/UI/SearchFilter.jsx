@@ -57,38 +57,36 @@ const SearchFilter = ({
 
           {/* Sort Dropdown */}
           <div className="flex sm:flex-nowrap gap-4">
-          <div className="w-full sm:w-auto min-w-[140px]">
-            <select
-              onChange={(e) => sortCountries(e.target.value)}
-              className="w-full px-4 py-2 rounded-xl border border-gray-700 bg-[#202020] text-white text-sm
+            <div className="w-full sm:w-auto min-w-[140px]">
+              <select
+                onChange={(e) => sortCountries(e.target.value)}
+                className="w-full px-4 py-2 rounded-xl border border-gray-700 bg-[#202020] text-white text-sm
               appearance-none cursor-pointer hover:border-gray-600 focus:border-blue-500 
               focus:outline-none focus:ring-1 focus:ring-blue-500 transition-all duration-300"
-            >
-              <option value="">Sort By</option>
-              <option value="asc">(A → Z)</option>
-              <option value="desc">(Z → A)</option>
-            </select>
-          </div>
-
-          {/* Region Filter */}
-          <div className="w-full sm:w-auto min-w-[140px]">
-            <select
-              value={filter}
-              onChange={handleSelectChange}
-              className="w-full px-4 py-2 rounded-xl border border-gray-700 bg-[#202020] text-white text-sm
-              appearance-none cursor-pointer hover:border-gray-600 focus:border-blue-500 
-              focus:outline-none focus:ring-1 focus:ring-blue-500 transition-all duration-300"
-            >
-                <option value="all">All
-              </option>
-              <option value="Africa">Africa</option>
-              <option value="Americas">Americas</option>
-              <option value="Asia">Asia</option>
-              <option value="Europe">Europe</option>
-              <option value="Oceania">Oceania</option>
+              >
+                <option value="">Sort By</option>
+                <option value="asc">(A → Z)</option>
+                <option value="desc">(Z → A)</option>
               </select>
-             
-          </div>
+            </div>
+
+            {/* Region Filter */}
+            <div className="w-full sm:w-auto min-w-[140px]">
+              <select
+                value={filter}
+                onChange={handleSelectChange}
+                className="w-full px-4 py-2 rounded-xl border border-gray-700 bg-[#202020] text-white text-sm
+              appearance-none cursor-pointer hover:border-gray-600 focus:border-blue-500 
+              focus:outline-none focus:ring-1 focus:ring-blue-500 transition-all duration-300"
+              >
+                <option value="all">All</option>
+                <option value="Africa">Africa</option>
+                <option value="Americas">Americas</option>
+                <option value="Asia">Asia</option>
+                <option value="Europe">Europe</option>
+                <option value="Oceania">Oceania</option>
+              </select>
+            </div>
           </div>
         </div>
       </div>
